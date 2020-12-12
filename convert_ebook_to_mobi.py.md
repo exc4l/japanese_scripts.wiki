@@ -28,3 +28,5 @@ Options:
 ```
 
 This message already explains everything needed. Calibre only uses one thread but utilizes it completetly. Therefore, we can use several threads to speed up the conversion. The script also removes furigana if present via the rt tag. It uses the default mode which could lower the quality of the images but I've found that the conversion takes an unreasonably long time if one tries to get higher resolutions.
+
+Files only get converted if there is no mobi of the same name present.
