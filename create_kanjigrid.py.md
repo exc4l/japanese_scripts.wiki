@@ -1,0 +1,26 @@
+## Preparation
+
+The `./resources/.known_words.txt` is required. Run anki_create_known_words.py beforehand or create it manually.
+
+## Execution
+
+Running the program with the help flag we can see the following message:
+
+```
+python create_kanjigrid.py -h
+Usage: create_kanjigrid.py [OPTIONS]
+
+Options:
+  -P, --print-unknown-kanji  print unknown kanji in the grading  [default:
+                             False]
+
+  -h, --help                 Show this message and exit.  [default: False]
+```
+
+Activating the `--print-unknown-kanji` flag will result in all unknown kanjis in the grading being printed inside the command line.
+
+Currently it uses fixed fonts, thresholds, colors and one fixed grading based on the jouyou kanji and the corresponding school grades.
+
+The current result looks like the following picture:
+
+<img src="https://raw.githubusercontent.com/exc4l/japanese_scripts/main/wiki_files/kanjigrid_demo.png" />
