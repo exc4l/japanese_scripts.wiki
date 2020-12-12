@@ -48,6 +48,19 @@ In total the script creates/modifies three(four) files:
 1. .known_words.txt
 2. .previous.txt
 3. .progress.csv
-4. Kanjigrid_CURRENT_DATE.png
+4. (Kanjigrid_CURRENT_DATE.png)
 
+`.known_words.txt` is just a text file filled with known words. One word per line.
 
+`.previous.txt` is where the script saves the message to print it in the execution.
+
+`.progress.csv` keeps track on how the records change over time. Currently tracks known words and every kanji that occurs in the known words.
+```
+Index,Date,Time,Words,Kanji
+0,19/10/2020,12:16:01,4051,1412
+1,20/10/2020,08:00:53,4059,1414
+2,20/10/2020,09:34:20,4059,1414
+3,21/10/2020,17:49:20,4065,1417
+```
+
+`Kanjigrid_CURRENT_DATE.png` is explained in the create_kanjigrid.py section.
