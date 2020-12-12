@@ -37,7 +37,7 @@ After extracting the mobi a raw html and the images is obtained. These are put i
 
 The raw html:
 
-<img src="https://raw.githubusercontent.com/exc4l/japanese_scripts/main/wiki_files/raw_html_example.png" />
+<img width=500 src="https://raw.githubusercontent.com/exc4l/japanese_scripts/main/wiki_files/raw_html_example.png" />
 
 ### Do Html
 
@@ -45,7 +45,7 @@ While the raw html is readable it's not what I prefer. The html part, therefore,
 
 The result:
 
-<img src="https://raw.githubusercontent.com/exc4l/japanese_scripts/main/wiki_files/html_done_example.png" />
+<img width=500 src="https://raw.githubusercontent.com/exc4l/japanese_scripts/main/wiki_files/html_done_example.png" />
 
 
 
@@ -57,5 +57,5 @@ The reason why I use this is that I found that due to the convenience of Yomicha
 
 Result:
 
-<img src="https://raw.githubusercontent.com/exc4l/japanese_scripts/main/wiki_files/kanji_done_example.png" />
+<img width=500 src="https://raw.githubusercontent.com/exc4l/japanese_scripts/main/wiki_files/kanji_done_example.png" />
 
