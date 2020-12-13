@@ -23,4 +23,4 @@ Currently it uses fixed fonts, thresholds, colors and one fixed grading based on
 
 The current result looks like the following picture:
 
-<img src="https://raw.githubusercontent.com/exc4l/japanese_scripts/main/wiki_files/kanjigrid_demo.png" />
+<img src="https://raw.githubusercontent.com/exc4l/japanese_scripts/main/wiki_files/demo_kanjigrid.png" />
